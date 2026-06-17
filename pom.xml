@@ -1,15 +1,13 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0">
-
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>tomcat-jenkins-app</artifactId>
+    <artifactId>httpd-site</artifactId>
     <version>1.0</version>
     <packaging>war</packaging>
 
     <build>
         <plugins>
-
             <plugin>
                 <artifactId>maven-war-plugin</artifactId>
                 <version>3.4.0</version>
@@ -17,7 +15,6 @@
                     <failOnMissingWebXml>false</failOnMissingWebXml>
                 </configuration>
             </plugin>
-
         </plugins>
     </build>
 
